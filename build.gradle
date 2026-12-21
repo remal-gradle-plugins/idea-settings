@@ -72,7 +72,7 @@ dependencies {
     }
 
 
-    testImplementation 'org.json:json:20260814'
+    testImplementation 'org.json:json:20261213'
 }
 
 gradlePlugin {
